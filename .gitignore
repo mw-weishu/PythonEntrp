@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets: never commit API keys or tokens
+.streamlit/secrets.toml
+.env
+
+# Local database and model cache
+data/*.db
+models/

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 603,
+    "title": "The Matrix",
+    "overview": "A hacker learns that the world he lives in is a simulation and joins a rebellion against the machines that run it.",
+    "release_year": 1999,
+    "genres": ["Action", "Science Fiction"],
+    "rating": 8.2,
+    "poster_url": null,
+    "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"]
+  },
+  {
+    "id": 27205,
+    "title": "Inception",
+    "overview": "A thief who steals secrets from dreams is asked to plant an idea in someone's mind instead.",
+    "release_year": 2010,
+    "genres": ["Action", "Science Fiction", "Adventure"],
+    "rating": 8.4,
+    "poster_url": null,
+    "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"]
+  },
+  {
+    "id": 862,
+    "title": "Toy Story",
+    "overview": "A cowboy doll feels pushed aside when a new space ranger toy arrives in a boy's room.",
+    "release_year": 1995,
+    "genres": ["Animation", "Comedy", "Family"],
+    "rating": 8.0,
+    "poster_url": null,
+    "cast": ["Tom Hanks", "Tim Allen"]
+  },
+  {
+    "id": 597,
+    "title": "Titanic",
+    "overview": "Two young people from different social classes fall in love on board a ship's first and last voyage.",
+    "release_year": 1997,
+    "genres": ["Drama", "Romance"],
+    "rating": 7.9,
+    "poster_url": null,
+    "cast": ["Leonardo DiCaprio", "Kate Winslet"]
+  },
+  {
+    "id": 694,
+    "title": "The Shining",
+    "overview": "A writer takes a winter job looking after an empty mountain hotel with his family, and slowly loses his mind.",
+    "release_year": 1980,
+    "genres": ["Horror", "Thriller"],
+    "rating": 8.2,
+    "poster_url": null,
+    "cast": ["Jack Nicholson", "Shelley Duvall"]
+  },
+  {
+    "id": 137,
+    "title": "Groundhog Day",
+    "overview": "A grumpy TV weatherman finds himself living the same day in a small town again and again.",
+    "release_year": 1993,
+    "genres": ["Comedy", "Fantasy", "Romance"],
+    "rating": 7.7,
+    "poster_url": null,
+    "cast": ["Bill Murray", "Andie MacDowell"]
+  }
+]
