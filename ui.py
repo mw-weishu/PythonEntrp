@@ -21,9 +21,9 @@ def get_service() -> CineMatch:
     return CineMatch("data/cinematch.db", token)
 
 
-def current_user_id() -> int:
-    """The logged-in user's id. STUB: 1 until the login in app.py exists."""
-    return st.session_state.get("user_id", 1)
+def current_user_id() -> int | None:
+    """The logged-in user's id, or None when nobody is logged in (login is in app.py)."""
+    return st.session_state.get("user_id")
 
 
 def movie_grid(movies: list[Movie], key: str, columns: int = 5) -> None:
