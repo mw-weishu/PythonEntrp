@@ -1,9 +1,9 @@
 """Shared helpers for the pages.
 
 Owner: Zoey (P3). Tasks P3-1 and P3-2 in the team tasks document.
-
-STUB: the grids only print the data. Replace them with real movie cards.
 """
+
+import html
 
 import streamlit as st
 
@@ -26,11 +26,58 @@ def current_user_id() -> int | None:
     return st.session_state.get("user_id")
 
 
+
+def poster(movie: Movie) -> None:
+    """The poster, or a grey box with the title when there is no poster."""
+    if movie["poster_url"]:
+        st.image(movie["poster_url"], width="stretch")
+    else:
+        title = html.escape(movie["title"])
+        st.markdown(
+            '<div style="aspect-ratio: 2 / 3; background: #4a4a4a; color: #eee; '
+            "display: flex; align-items: center; justify-content: center; "
+            f'text-align: center; padding: 1rem; border-radius: 0.5rem;">{title}</div>',
+            unsafe_allow_html=True,
+        )
+
+
+def open_details(movie_id: int) -> None:
+    """Remember the movie and go to the details page."""
+    st.session_state["movie_id"] = movie_id
+    st.switch_page("pages/details.py")
+
+
+def movie_card(movie: Movie, key: str, reason: str | None = None) -> None:
+    """One movie: poster, title, year, rating, two genres, reason, Details button.  (P3-2)"""
+    with st.container(border=True):
+        poster(movie)
+        st.markdown(f"**{movie['title']}**")
+        year = movie["release_year"] or "—"
+        lines = [f"{year} · ★ {movie['rating']:.1f}"]
+        if movie["genres"]:
+            lines.append(", ".join(movie["genres"][:2]))
+        if reason:
+            lines.append(f"_{reason}_")
+        st.caption("  \n".join(lines))  # "  \n" is a line break in Markdown
+        if st.button("Details", key=f"{key}-details", width="stretch"):
+            open_details(movie["id"])
+
+
 def movie_grid(movies: list[Movie], key: str, columns: int = 5) -> None:
     """Movies as a grid of cards with a Details button.  (P3-2)"""
-    st.write(movies)
+    for start in range(0, len(movies), columns):
+        row = st.columns(columns)
+        for offset, movie in enumerate(movies[start:start + columns]):
+            with row[offset]:
+                movie_card(movie, key=f"{key}-{start + offset}-{movie['id']}")
 
 
 def recommendation_grid(recs: list[Recommendation], key: str, columns: int = 5) -> None:
     """Recommendations as cards, with the reason under each.  (P3-2)"""
-    st.write(recs)
+    for start in range(0, len(recs), columns):
+        row = st.columns(columns)
+        for offset, rec in enumerate(recs[start:start + columns]):
+            with row[offset]:
+                movie = rec["movie"]
+                movie_card(movie, key=f"{key}-{start + offset}-{movie['id']}",
+                           reason=rec["reason"])
