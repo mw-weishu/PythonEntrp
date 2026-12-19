@@ -26,6 +26,7 @@ def current_user_id() -> int | None:
     return st.session_state.get("user_id")
 
 
+
 def poster(movie: Movie) -> None:
     """The poster, or a grey box with the title when there is no poster."""
     if movie["poster_url"]:
