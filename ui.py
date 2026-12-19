@@ -61,7 +61,14 @@ def movie_card(movie: Movie, key: str, reason: str | None = None) -> None:
         st.caption("  \n".join(lines))  # "  \n" is a line break in Markdown
         if st.button("Details", key=f"{key}-details", width="stretch"):
             open_details(movie["id"])
-
+        # Like straight from the card, so users don't have to open every movie.  (P3-9)
+        user_id = current_user_id()
+        if user_id is not None:
+            service = get_service()
+            liked = movie["id"] in service.profile(user_id)["liked"]
+            st.button("❤️ Liked" if liked else "🤍 Like", key=f"{key}-like",
+                      width="stretch", disabled=liked,
+                      on_click=service.rate, args=(user_id, movie["id"], True))
 
 def movie_grid(movies: list[Movie], key: str, columns: int = 5) -> None:
     """Movies as a grid of cards with a Details button.  (P3-2)"""
