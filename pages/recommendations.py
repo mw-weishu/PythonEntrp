@@ -3,7 +3,7 @@
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import current_user_id, get_service, recommendation_grid
+from ui import current_user_id, get_service, login_hint, recommendation_grid
 
 service = get_service()
 user_id = current_user_id()
@@ -13,7 +13,7 @@ for_you, describe = st.tabs(["For you", "Describe what you want"])
 
 with for_you:
     if user_id is None:
-        st.info("Log in to get personal recommendations.")
+        login_hint("Log in to get personal recommendations.")
     else:
         try:
             profile = service.profile(user_id)
