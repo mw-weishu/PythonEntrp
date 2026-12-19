@@ -12,6 +12,9 @@ movie_id = st.session_state.get("movie_id")
 if movie_id is None:
     st.title("Movie details")
     st.info("Choose a movie first.")
+    # Give a way forward instead of a dead end.  (P3-9)
+    st.page_link("pages/home.py", label="Browse movies on Home", icon="🏠")
+    st.page_link("pages/search.py", label="Search for a movie", icon="🔎")
     st.stop()
 
 try:
