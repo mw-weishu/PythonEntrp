@@ -3,7 +3,7 @@
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import current_user_id, get_service, poster
+from ui import current_user_id, get_service, login_hint, poster
 
 service = get_service()
 user_id = current_user_id()
@@ -39,7 +39,7 @@ with right:
 
     st.divider()
     if user_id is None:
-        st.info("Log in to rate movies and use your watchlist.")
+        login_hint("Log in to rate movies and use your watchlist.")
     else:
         profile = service.profile(user_id)
         liked = movie_id in profile["liked"]

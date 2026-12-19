@@ -3,14 +3,14 @@
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import current_user_id, get_service, movie_grid
+from ui import current_user_id, get_service, login_hint, movie_grid
 
 service = get_service()
 user_id = current_user_id()
 
 st.title("Profile")
 if user_id is None:
-    st.info("Log in to see your profile.")
+    login_hint("Log in to see your profile.")
     st.stop()
 
 try:

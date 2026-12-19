@@ -26,6 +26,12 @@ def current_user_id() -> int | None:
     return st.session_state.get("user_id")
 
 
+def login_hint(message: str) -> None:
+    """A message for logged-out users that also says where the login form is.  (P3-9)"""
+    st.info(f"{message}  \nUse the **Account** form in the sidebar. "
+            "On a phone, tap **»** at the top left to open it.")
+
+
 
 def poster(movie: Movie) -> None:
     """The poster, or a grey box with the title when there is no poster."""
