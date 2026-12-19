@@ -34,7 +34,7 @@ def poster(movie: Movie) -> None:
     else:
         title = html.escape(movie["title"])
         st.markdown(
-            '<div style="aspect-ratio: 2 / 3; background: #4a4a4a; color: #eee; '
+            '<div style="aspect-ratio: 2 / 3; background: #30363d; color: #e6edf3; '
             "display: flex; align-items: center; justify-content: center; "
             f'text-align: center; padding: 1rem; border-radius: 0.5rem;">{title}</div>',
             unsafe_allow_html=True,
