@@ -1,0 +1,8 @@
+# CineMatch theme. Owner: Zoey (P3), task P3-8.
+[theme]
+base = "dark"
+primaryColor = "#01b4e4"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#161b22"
+textColor = "#e6edf3"
+borderColor = "#30363d"
