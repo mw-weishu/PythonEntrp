@@ -10,7 +10,6 @@ function with the real implementation; keep the names and parameters.
 import requests  # noqa: F401  (used by the real implementation)
 
 from cinematch.models import Movie
-from cinematch.sample_data import load_sample_movies, sample_genre_names
 
 BASE_URL = "https://api.themoviedb.org/3"
 IMAGE_BASE_URL = "https://image.tmdb.org/t/p/w342"
@@ -90,24 +89,30 @@ class TmdbClient:
 
     def details(self, movie_id: int) -> Movie:
         """One movie with up to 5 cast names.  (P4-4)"""
-        for movie in load_sample_movies():
-            if movie["id"] == movie_id:
-                return movie
-        raise TmdbError("TMDB returned 404")
+        data = self._get(f"/movie/{movie_id}", append_to_response="credits")
+        return parse_movie(data, self.genres())
 
     def discover(self, genres=(), year_from=None, year_to=None,
                  min_rating=None, page: int = 1) -> list[Movie]:
         """Movies filtered by genre names, years and minimum rating.  (P4-4)"""
-        result = []
-        for movie in load_sample_movies():
-            year = movie["release_year"] or 0
-            if genres and not set(genres) & set(movie["genres"]):
-                continue
-            if year_from is not None and year < year_from:
-                continue
-            if year_to is not None and year > year_to:
-                continue
-            if min_rating is not None and movie["rating"] < min_rating:
-                continue
-            result.append(movie)
-        return result
+        params = {"page": page, "vote_count.gte": 50, "sort_by": "popularity.desc"}
+        if genres:
+            names = self.genres()
+            ids = [str(gid) for gid, name in names.items() if name in genres]
+            if ids:
+                params["with_genres"] = "|".join(ids)
+        if year_from is not None:
+            params["primary_release_date.gte"] = f"{year_from}-01-01"
+        if year_to is not None:
+            params["primary_release_date.lte"] = f"{year_to}-12-31"
+        if min_rating is not None:
+            params["vote_average.gte"] = min_rating
+        data = self._get("/discover/movie", **params)
+        names = self.genres()
+        return [parse_movie(raw, names) for raw in data["results"]]
+
+    def recommendations_for(self, movie_id: int) -> list[Movie]:
+        """Movies TMDB suggests for this movie.  (P4-4)"""
+        data = self._get(f"/movie/{movie_id}/recommendations")
+        names = self.genres()
+        return [parse_movie(raw, names) for raw in data["results"]]
