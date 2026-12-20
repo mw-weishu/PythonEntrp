@@ -59,6 +59,7 @@ class FakeSession:
 
     def get(self, url, params=None, headers=None, timeout=None):
         self.calls.append(url)
+        self.last_params = params
         path = url.split("/3", 1)[1]
         if self.status_code != 200:
             return FakeResponse({}, self.status_code)
@@ -124,4 +125,49 @@ def test_401_raises_tmdb_error():
         assert str(error) == "TMDB returned 401"
     else:
         raise AssertionError("expected TmdbError")
+
+
+def details_session():
+    return FakeSession({
+        "/genre/movie/list": load("genres.json"),
+        "/movie/603": load("details_603.json"),
+        "/discover/movie": load("discover.json"),
+        "/movie/603/recommendations": load("recommendations_603.json"),
+    })
+
+
+def test_details_the_matrix_has_five_cast_names():
+    client = TmdbClient("token", session=details_session())
+    movie = client.details(603)
+    assert movie["title"] == "The Matrix"
+    assert len(movie["cast"]) == 5
+
+
+def test_discover_sends_the_exact_parameters():
+    session = details_session()
+    client = TmdbClient("token", session=session)
+    client.discover(["Comedy"], 1990, 1999, 6.5)
+    assert session.last_params == {
+        "language": "en-US",
+        "page": 1,
+        "with_genres": "35",
+        "primary_release_date.gte": "1990-01-01",
+        "primary_release_date.lte": "1999-12-31",
+        "vote_average.gte": 6.5,
+        "vote_count.gte": 50,
+        "sort_by": "popularity.desc",
+    }
+
+
+def test_discover_returns_movies():
+    client = TmdbClient("token", session=details_session())
+    movies = client.discover(["Comedy"], 1990, 1999, 6.5)
+    assert movies
+
+
+def test_recommendations_for_returns_movies():
+    client = TmdbClient("token", session=details_session())
+    movies = client.recommendations_for(603)
+    assert movies
+    assert all("title" in movie for movie in movies)
 
