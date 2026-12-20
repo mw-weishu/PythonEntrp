@@ -48,7 +48,9 @@ with st.sidebar:
         if "login_error" in st.session_state:
             st.warning(st.session_state["login_error"])
 
-navigation.run()
+# The page goes into this box, and the footer is drawn below it *before* the page
+# runs. So the footer stays even when a page ends early with st.stop().  (P3-9)
+page_area = st.container()
 
 # Footer on every page. TMDB requires its logo and this sentence (official logo:
 # themoviedb.org/about/logos-attribution); the logo stays small, less prominent than ours.
@@ -61,3 +63,6 @@ st.markdown(
     "&nbsp;&nbsp;<small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small>",
     unsafe_allow_html=True,
 )
+
+with page_area:
+    navigation.run()
