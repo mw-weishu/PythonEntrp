@@ -22,7 +22,27 @@ class TmdbError(Exception):
 
 def parse_movie(raw: dict, genre_names: dict[int, str]) -> Movie:
     """Turn one TMDB movie (list item or details) into a Movie.  (P4-2)"""
-    raise NotImplementedError("P4-2: parse_movie is not written yet")
+    if raw.get("genres"):
+        genres = [genre["name"] for genre in raw["genres"]]
+    else:
+        genres = [genre_names[gid] for gid in raw.get("genre_ids", []) if gid in genre_names]
+
+    date = raw.get("release_date") or ""
+    release_year = int(date[:4]) if date[:4].isdigit() else None
+
+    # only details carry credits; list items give an empty cast
+    cast_entries = (raw.get("credits") or {}).get("cast") or []
+
+    return {
+        "id": raw["id"],
+        "title": raw["title"],
+        "overview": raw.get("overview") or "",
+        "release_year": release_year,
+        "genres": genres,
+        "rating": float(raw.get("vote_average") or 0),
+        "poster_url": IMAGE_BASE_URL + raw["poster_path"] if raw.get("poster_path") else None,
+        "cast": [person["name"] for person in cast_entries[:5]],
+    }
 
 
 class TmdbClient:
