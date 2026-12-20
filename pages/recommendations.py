@@ -39,10 +39,14 @@ with describe:
                     # Kept in the session so the cards (and their Details buttons)
                     # are still there when the page runs again after a click.
                     st.session_state["describe_results"] = service.describe(text)
+                    st.session_state["describe_text"] = text
             except ServiceError as error:
                 st.error(str(error))
     results = st.session_state.get("describe_results")
-    if results:
+    if results is not None and st.session_state.get("describe_text") != text:
+        # The text changed since the last search: don't show cards for the old text.  (P3-9)
+        st.info("You changed the description. Press **Find movies** to search again.")
+    elif results:
         recommendation_grid(results, key="describe")
     elif results == []:
         st.info("No movies found. Try describing it in other words.")
