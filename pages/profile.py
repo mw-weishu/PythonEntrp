@@ -3,7 +3,9 @@
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import current_user_id, get_service, login_hint, movie_grid
+from ui import current_user_id, get_service, login_hint, movie_grid, require_app
+
+require_app()
 
 service = get_service()
 user_id = current_user_id()
