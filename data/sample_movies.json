@@ -1,62 +1,609 @@
 [
   {
-    "id": 603,
-    "title": "The Matrix",
-    "overview": "A hacker learns that the world he lives in is a simulation and joins a rebellion against the machines that run it.",
-    "release_year": 1999,
-    "genres": ["Action", "Science Fiction"],
-    "rating": 8.2,
-    "poster_url": null,
-    "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"]
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 6.694,
+    "poster_url": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Pedro Pascal",
+      "Paul Rudd"
+    ]
+  },
+  {
+    "id": 1170608,
+    "title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "rating": 7.433,
+    "poster_url": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa",
+      "Florence Pugh",
+      "Rebecca Ferguson"
+    ]
+  },
+  {
+    "id": 940009,
+    "title": "Ray Gunn",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "release_year": 2026,
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Crime",
+      "Mystery"
+    ],
+    "rating": 7.9,
+    "poster_url": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "cast": [
+      "Sam Rockwell",
+      "Scarlett Johansson",
+      "Tom Waits",
+      "Bobby Cannavale",
+      "Alan Tudyk"
+    ]
+  },
+  {
+    "id": 969681,
+    "title": "Spider-Man: Brand New Day",
+    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 8.4,
+    "poster_url": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "cast": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon"
+    ]
+  },
+  {
+    "id": 1117898,
+    "title": "The Cat in the Hat",
+    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "release_year": 2026,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "rating": 7.059,
+    "poster_url": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+    "cast": [
+      "Bill Hader",
+      "Xochitl Gomez",
+      "Tiago Martinez",
+      "Matt Berry",
+      "Quinta Brunson"
+    ]
+  },
+  {
+    "id": 1286656,
+    "title": "I Play Rocky",
+    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "release_year": 2026,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "rating": 8.112,
+    "poster_url": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "cast": [
+      "Anthony Ippolito",
+      "AnnaSophia Robb",
+      "P.J. Byrne",
+      "Toby Kebbell",
+      "Jay Duplass"
+    ]
+  },
+  {
+    "id": 1368337,
+    "title": "The Odyssey",
+    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "release_year": 2026,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "rating": 8.0,
+    "poster_url": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Himesh Patel"
+    ]
+  },
+  {
+    "id": 1623160,
+    "title": "Proxies",
+    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+    "release_year": 2026,
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Crime"
+    ],
+    "rating": 7.922,
+    "poster_url": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+    "cast": [
+      "Eduard Fernández",
+      "Mario Casas",
+      "Blanca Suárez",
+      "Nicolás Francella",
+      "Alexandra Jiménez"
+    ]
+  },
+  {
+    "id": 1515392,
+    "title": "Bad Day",
+    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "release_year": 2026,
+    "genres": [
+      "Comedy"
+    ],
+    "rating": 6.2,
+    "poster_url": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "cast": [
+      "Cameron Diaz",
+      "Rhenzy Feliz",
+      "Danielle Brooks",
+      "Jessica Belkin",
+      "Ed O'Neill"
+    ]
+  },
+  {
+    "id": 1400940,
+    "title": "Clayface",
+    "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "release_year": 2026,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "rating": 7.734,
+    "poster_url": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "cast": [
+      "Tom Rhys Harries",
+      "Naomi Ackie",
+      "Eddie Marsan",
+      "Max Minghella",
+      "David Dencik"
+    ]
+  },
+  {
+    "id": 1381273,
+    "title": "Paper Tiger",
+    "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+    "release_year": 2026,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "rating": 7.069,
+    "poster_url": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "cast": []
+  },
+  {
+    "id": 656908,
+    "title": "Ramayana: Rise of a Legend",
+    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    "release_year": 2026,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "rating": 7.3,
+    "poster_url": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+    "cast": []
+  },
+  {
+    "id": 791523,
+    "title": "Wildwood",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+    "release_year": 2026,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 8.267,
+    "poster_url": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "cast": []
+  },
+  {
+    "id": 1870711,
+    "title": "Avengers: Doomsday World Premiere",
+    "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+    "release_year": 2026,
+    "genres": [],
+    "rating": 6.4,
+    "poster_url": "https://image.tmdb.org/t/p/w342/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+    "cast": []
+  },
+  {
+    "id": 1423191,
+    "title": "Resident Evil",
+    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+    "release_year": 2026,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "rating": 7.515,
+    "poster_url": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "cast": []
+  },
+  {
+    "id": 1458099,
+    "title": "The Only Living Pickpocket in New York",
+    "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "release_year": 2026,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "rating": 7.106,
+    "poster_url": "https://image.tmdb.org/t/p/w342/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+    "cast": []
+  },
+  {
+    "id": 1389765,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "release_year": 2026,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 7.967,
+    "poster_url": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "cast": []
+  },
+  {
+    "id": 1437511,
+    "title": "How to Rob a Bank",
+    "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+    "release_year": 2026,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "rating": 6.7,
+    "poster_url": "https://image.tmdb.org/t/p/w342/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+    "cast": []
+  },
+  {
+    "id": 1567605,
+    "title": "Ebenezer",
+    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+    "release_year": 2026,
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "rating": 7.477,
+    "poster_url": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+    "cast": []
+  },
+  {
+    "id": 1058424,
+    "title": "Hope",
+    "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Action"
+    ],
+    "rating": 7.096,
+    "poster_url": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+    "cast": []
+  },
+  {
+    "id": 1584720,
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+    "release_year": 2026,
+    "genres": [
+      "Comedy"
+    ],
+    "rating": 5.2,
+    "poster_url": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "cast": []
+  },
+  {
+    "id": 1300968,
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 7.573,
+    "poster_url": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "cast": []
+  },
+  {
+    "id": 693134,
+    "title": "Dune: Part Two",
+    "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+    "release_year": 2024,
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "rating": 8.1,
+    "poster_url": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+    "cast": []
+  },
+  {
+    "id": 771,
+    "title": "Home Alone",
+    "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+    "release_year": 1990,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "rating": 7.484,
+    "poster_url": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "cast": []
+  },
+  {
+    "id": 438631,
+    "title": "Dune",
+    "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+    "release_year": 2021,
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "rating": 7.789,
+    "poster_url": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+    "cast": []
+  },
+  {
+    "id": 755898,
+    "title": "War of the Worlds",
+    "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
+    "release_year": 2025,
+    "genres": [
+      "Science Fiction",
+      "Thriller"
+    ],
+    "rating": 4.034,
+    "poster_url": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+    "cast": []
+  },
+  {
+    "id": 1003598,
+    "title": "Avengers: Secret Wars",
+    "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+    "release_year": 2027,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 0.0,
+    "poster_url": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+    "cast": []
+  },
+  {
+    "id": 299536,
+    "title": "Avengers: Infinity War",
+    "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+    "release_year": 2018,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "rating": 8.245,
+    "poster_url": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+    "cast": []
+  },
+  {
+    "id": 157336,
+    "title": "Interstellar",
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "release_year": 2014,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "rating": 8.5,
+    "poster_url": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+    "cast": []
   },
   {
     "id": 27205,
     "title": "Inception",
-    "overview": "A thief who steals secrets from dreams is asked to plant an idea in someone's mind instead.",
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
     "release_year": 2010,
-    "genres": ["Action", "Science Fiction", "Adventure"],
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Crime"
+    ],
     "rating": 8.4,
-    "poster_url": null,
-    "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"]
+    "poster_url": "https://image.tmdb.org/t/p/w342/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+    "cast": []
   },
   {
-    "id": 862,
-    "title": "Toy Story",
-    "overview": "A cowboy doll feels pushed aside when a new space ranger toy arrives in a boy's room.",
-    "release_year": 1995,
-    "genres": ["Animation", "Comedy", "Family"],
-    "rating": 8.0,
-    "poster_url": null,
-    "cast": ["Tom Hanks", "Tim Allen"]
+    "id": 872585,
+    "title": "Oppenheimer",
+    "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+    "release_year": 2023,
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "rating": 8.023,
+    "poster_url": "https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+    "cast": []
   },
   {
-    "id": 597,
-    "title": "Titanic",
-    "overview": "Two young people from different social classes fall in love on board a ship's first and last voyage.",
-    "release_year": 1997,
-    "genres": ["Drama", "Romance"],
-    "rating": 7.9,
-    "poster_url": null,
-    "cast": ["Leonardo DiCaprio", "Kate Winslet"]
+    "id": 1301248,
+    "title": "Between 2 Families",
+    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+    "release_year": 2026,
+    "genres": [
+      "Comedy"
+    ],
+    "rating": 6.8,
+    "poster_url": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+    "cast": []
   },
   {
-    "id": 694,
-    "title": "The Shining",
-    "overview": "A writer takes a winter job looking after an empty mountain hotel with his family, and slowly loses his mind.",
-    "release_year": 1980,
-    "genres": ["Horror", "Thriller"],
-    "rating": 8.2,
-    "poster_url": null,
-    "cast": ["Jack Nicholson", "Shelley Duvall"]
+    "id": 24428,
+    "title": "The Avengers",
+    "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+    "release_year": 2012,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "rating": 8.089,
+    "poster_url": "https://image.tmdb.org/t/p/w342/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+    "cast": []
   },
   {
-    "id": 137,
-    "title": "Groundhog Day",
-    "overview": "A grumpy TV weatherman finds himself living the same day in a small town again and again.",
-    "release_year": 1993,
-    "genres": ["Comedy", "Fantasy", "Romance"],
-    "rating": 7.7,
-    "poster_url": null,
-    "cast": ["Bill Murray", "Andie MacDowell"]
+    "id": 1481600,
+    "title": "Operation Kabul",
+    "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+    "release_year": 2025,
+    "genres": [
+      "Action",
+      "History",
+      "Drama",
+      "War"
+    ],
+    "rating": 6.688,
+    "poster_url": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "cast": []
+  },
+  {
+    "id": 687163,
+    "title": "Project Hail Mary",
+    "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+    "release_year": 2026,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Comedy"
+    ],
+    "rating": 8.6,
+    "poster_url": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+    "cast": []
+  },
+  {
+    "id": 299534,
+    "title": "Avengers: Endgame",
+    "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+    "release_year": 2019,
+    "genres": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "rating": 8.245,
+    "poster_url": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+    "cast": []
+  },
+  {
+    "id": 1765072,
+    "title": "You Can See Everything",
+    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "release_year": 2026,
+    "genres": [
+      "Documentary"
+    ],
+    "rating": 8.288,
+    "poster_url": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+    "cast": []
+  },
+  {
+    "id": 1137888,
+    "title": "The Man with the Bag",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+    "release_year": 2026,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Action",
+      "Fantasy"
+    ],
+    "rating": 6.53,
+    "poster_url": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "cast": []
+  },
+  {
+    "id": 617126,
+    "title": "The Fantastic 4: First Steps",
+    "overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+    "release_year": 2025,
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "rating": 6.917,
+    "poster_url": "https://image.tmdb.org/t/p/w342/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+    "cast": []
+  },
+  {
+    "id": 1653298,
+    "title": "Prasert",
+    "overview": "A car rental company owner accidentally witnesses a murder, making him and his family targets of a ruthless gang.",
+    "release_year": 2026,
+    "genres": [
+      "Action",
+      "Drama",
+      "Crime",
+      "Comedy"
+    ],
+    "rating": 2.0,
+    "poster_url": "https://image.tmdb.org/t/p/w342/2iWR5FvZtEElfHsAbCe0RO4NViW.jpg",
+    "cast": []
   }
 ]
