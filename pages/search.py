@@ -21,23 +21,37 @@ except ServiceError as error:
 query = st.text_input("Movie title", placeholder="e.g. The Matrix")
 
 with st.expander("Filters"):
-    st.caption("Filters are used when the search box is empty.")
+    st.caption("Filters also apply to a title search.")
     this_year = date.today().year
     genres = st.multiselect("Genres", genre_names)
     year_from, year_to = st.slider("Release year", FIRST_YEAR, this_year, (FIRST_YEAR, this_year))
     min_rating = st.slider("Minimum rating", 0.0, 10.0, 0.0, step=0.5)
 
+# Only the filters the user actually changed; None means "no limit".
+chosen_from = year_from if year_from > FIRST_YEAR else None
+chosen_to = year_to if year_to < this_year else None
+chosen_rating = min_rating if min_rating > 0 else None
+
+
+def matches_filters(movie: dict) -> bool:
+    """True if a movie passes the filters, with the same rules as browse().  (P3-9)"""
+    if genres and not set(genres) & set(movie["genres"]):
+        return False
+    year = movie["release_year"]
+    if chosen_from is not None and (year is None or year < chosen_from):
+        return False
+    if chosen_to is not None and (year is None or year > chosen_to):
+        return False
+    return chosen_rating is None or movie["rating"] >= chosen_rating
+
+
 try:
     if query.strip():
-        movies = service.search(query)
+        # The filters apply to the title search too.  (P3-9)
+        movies = [movie for movie in service.search(query) if matches_filters(movie)]
     else:
-        # Send only the filters the user actually changed.
-        movies = service.browse(
-            genres=genres,
-            year_from=year_from if year_from > FIRST_YEAR else None,
-            year_to=year_to if year_to < this_year else None,
-            min_rating=min_rating if min_rating > 0 else None,
-        )
+        movies = service.browse(genres=genres, year_from=chosen_from,
+                                year_to=chosen_to, min_rating=chosen_rating)
 except ServiceError as error:
     st.error(str(error))
     st.stop()
