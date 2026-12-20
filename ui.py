@@ -26,11 +26,20 @@ def current_user_id() -> int | None:
     return st.session_state.get("user_id")
 
 
+def require_app() -> None:
+    """Go to app.py if a page was opened by its own address (e.g. after a refresh).
+
+    Then Streamlit runs the page file alone, without the menu, login and footer
+    from app.py. Called first on every page.  (P3-9)
+    """
+    if "app_started" not in st.session_state:
+        st.switch_page("app.py")
+
+
 def login_hint(message: str) -> None:
     """A message for logged-out users that also says where the login form is.  (P3-9)"""
     st.info(f"{message}  \nUse the **Account** form in the sidebar. "
             "On a phone, tap **»** at the top left to open it.")
-
 
 
 def poster(movie: Movie) -> None:
@@ -75,6 +84,7 @@ def movie_card(movie: Movie, key: str, reason: str | None = None) -> None:
             st.button("❤️ Liked" if liked else "🤍 Like", key=f"{key}-like",
                       width="stretch", disabled=liked,
                       on_click=service.rate, args=(user_id, movie["id"], True))
+
 
 def movie_grid(movies: list[Movie], key: str, columns: int = 5) -> None:
     """Movies as a grid of cards with a Details button.  (P3-2)"""

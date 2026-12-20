@@ -17,6 +17,7 @@ pages = [
     st.Page("pages/recommendations.py", title="Recommendations", icon="✨"),
 ]
 navigation = st.navigation(pages)
+st.session_state["app_started"] = True  # pages check this, see ui.require_app()
 
 
 def log_in() -> None:

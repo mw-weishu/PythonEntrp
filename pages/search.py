@@ -5,7 +5,9 @@ from datetime import date
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import get_service, movie_grid
+from ui import get_service, movie_grid, require_app
+
+require_app()
 
 FIRST_YEAR = 1950
 
