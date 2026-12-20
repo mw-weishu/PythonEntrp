@@ -3,7 +3,9 @@
 import streamlit as st
 
 from cinematch.service import ServiceError
-from ui import get_service, movie_grid
+from ui import get_service, movie_grid, require_app
+
+require_app()
 
 st.title("CineMatch")
 st.write("Find your next movie: browse what is popular, search, or ask for recommendations.")
