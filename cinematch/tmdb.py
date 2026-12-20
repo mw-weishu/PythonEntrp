@@ -49,25 +49,44 @@ class TmdbClient:
     def __init__(self, token: str, session=None):
         """`session` defaults to requests.Session(); tests pass a fake one."""
         self.token = token
-        self.session = session
+        self.session = session or requests.Session()
+        self._genres: dict[int, str] | None = None
+
+    def _get(self, path: str, **params) -> dict:
+        """The one place every TMDB request goes through.  (P4-3)"""
+        params.setdefault("language", "en-US")
+        headers = {"Authorization": f"Bearer {self.token}", "accept": "application/json"}
+        response = self.session.get(BASE_URL + path, params=params, headers=headers, timeout=10)
+        if response.status_code != 200:
+            raise TmdbError(f"TMDB returned {response.status_code}")
+        return response.json()
 
     def genres(self) -> dict[int, str]:
-        """Genre id -> genre name.  (P4-3)"""
-        return {index: name for index, name in enumerate(sample_genre_names(), start=1)}
+        """Genre id -> genre name. Asks TMDB once and keeps the result.  (P4-3)"""
+        if self._genres is None:
+            data = self._get("/genre/movie/list")
+            self._genres = {genre["id"]: genre["name"] for genre in data["genres"]}
+        return self._genres
 
     def trending(self, limit: int = 20) -> list[Movie]:
         """Movies trending this week.  (P4-3)"""
-        return load_sample_movies()[:limit]
+        data = self._get("/trending/movie/week")
+        names = self.genres()
+        return [parse_movie(raw, names) for raw in data["results"][:limit]]
 
     def popular(self, page: int = 1) -> list[Movie]:
         """Popular movies, 20 per page.  (P4-3)"""
-        return load_sample_movies()
+        data = self._get("/movie/popular", page=page)
+        names = self.genres()
+        return [parse_movie(raw, names) for raw in data["results"]]
 
     def search(self, query: str, page: int = 1) -> list[Movie]:
-        """Movies whose title matches `query`.  (P4-3)"""
+        """Movies whose title matches `query`. Empty query: no request.  (P4-3)"""
         if not query.strip():
             return []
-        return [m for m in load_sample_movies() if query.lower() in m["title"].lower()]
+        data = self._get("/search/movie", query=query, page=page)
+        names = self.genres()
+        return [parse_movie(raw, names) for raw in data["results"]]
 
     def details(self, movie_id: int) -> Movie:
         """One movie with up to 5 cast names.  (P4-4)"""
